@@ -17,7 +17,7 @@ form.addEventListener('submit', async (event) => {
   }
   try {
     await signInWithEmailAndPassword(auth, email, passwordInput.value);
-    window.location.href = 'admin.html';
+    window.location.href = 'admin-real.html';
   } catch {
     alert('Não foi possível entrar. Confira o e-mail e a senha.');
   }
