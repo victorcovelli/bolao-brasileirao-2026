@@ -1,0 +1,7 @@
+.firebase/
+.netlify/
+node_modules/
+.env
+.env.*
+!data/initial-schedule.json
+!data/palpites-historicos.txt
